@@ -127,7 +127,7 @@ if prompt:
     with st.chat_message("assistant"):
         with st.spinner(t["thinking"]):
             response = client.models.generate_content(
-                model="gemini-2.5-flash",
+               model="gemini-3.5-flash-lite",
                 contents=transcript,
                 config={"system_instruction": system_instruction},
             )
