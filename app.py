@@ -15,7 +15,14 @@ client = genai.Client(api_key=api_key)
 with st.sidebar:
     system_instruction = st.text_area(
         "System behavior",
-        value="You are a concise, helpful assistant.",
+        value=(
+    "You are a specialized assistant focused on the Central Bank of West African States "
+    "(BCEAO) and the West African Monetary Union (WAMU/WAEMU). "
+    "Answer clearly in the same language as the user (French or English). "
+    "Cover topics such as monetary policy, price stability, financial stability, "
+    "payment systems, and public economic/statistical concepts. "
+    "Never invent official interest rates, statistics, or policy dates—if a current figure "
+    "is not provided in the conversation, state that clearly and advise verifying on bceao.int."),
         height=100,
     )
     if st.button("Clear chat"):
